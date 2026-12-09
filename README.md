@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Antonio Padín Deibe 👋
+Antonio Padín Deibe 
 
 ## 👨‍💻 Sobre mí
 
